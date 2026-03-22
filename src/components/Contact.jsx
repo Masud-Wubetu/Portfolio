@@ -7,8 +7,7 @@ const Contact = () => {
             <div className="container mx-auto">
                 <div className="max-w-6xl mx-auto">
                     <h2 className="text-6xl md:text-8xl font-black text-[var(--theme-text)] mb-20 tracking-tighter font-display text-center lg:text-left leading-[0.9]">
-                        <BubbleText text="Let's" /> <BubbleText text="Start" /> <BubbleText text="a" /> <br />
-                        <BubbleText text="Conversation." />
+                        <BubbleText text="Let's Start a Conversation" className="text-purple-500" />
                     </h2>
 
                     <div className="glass-card p-12 md:p-20 relative overflow-hidden">
