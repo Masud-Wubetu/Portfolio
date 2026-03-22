@@ -41,7 +41,7 @@ const Hero = () => {
                     </div>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-6 md:gap-12">
-                        <button className="w-full sm:w-auto px-14 py-6 border-2 border-[var(--theme-text)] text-[var(--theme-text)] font-black text-[10px] tracking-[0.4em] uppercase rounded-full transition-all hover:bg-[var(--theme-text)] hover:text-[var(--theme-bg)] hover:scale-110 active:scale-95 cursor-pointer">
+                        <button className="w-full sm:w-auto px-14 py-6 border-2 border-[var(--theme-text)] text-[var(--theme-text)] font-black text-[10px] tracking-[0.4em] uppercase rounded-full transition-all hover:bg-purple-600 hover:text-[var(--theme-bg)] hover:scale-110 active:scale-95 cursor-pointer">
                             Download CV
                         </button>
                         <button className="w-full sm:w-auto px-14 py-6 bg-[var(--theme-text)] text-[var(--theme-bg)] font-black text-[10px] tracking-[0.4em] uppercase rounded-full transition-all hover:scale-110 active:scale-95 shadow-[0_20px_50px_rgba(0,0,0,0.2)] cursor-pointer border-2 border-[var(--theme-text)]">
