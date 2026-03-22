@@ -115,10 +115,10 @@ const Projects = () => {
                             </div>
 
                             <div className="p-10">
-                                <span className="text-[10px] font-black text-purple-500 dark:text-white uppercase tracking-[0.5em] mb-4 block">
+                                <span className="text-[10px] font-black text-purple-500 dark:text-purple uppercase tracking-[0.5em] mb-4 block">
                                     {project.category}
                                 </span>
-                                <h3 className="text-3xl font-black text-[var(--theme-text)] mb-6 group-hover:text-purple-400 dark:group-hover:text-white transition-colors font-display tracking-tight">
+                                <h3 className="text-3xl font-black text-[var(--theme-text)] mb-6 group-hover:text-purple-400 dark:group-hover:text-puple transition-colors font-display tracking-tight">
                                     {project.title}
                                 </h3>
                                 <p className="text-[var(--theme-text-muted)] text-base font-light leading-relaxed mb-10 h-24 overflow-hidden">
