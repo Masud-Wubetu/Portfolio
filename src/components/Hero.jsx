@@ -24,13 +24,14 @@ const Hero = () => {
                     </div>
 
                     <div className="mb-8 overflow-hidden">
-                        <span className="inline-block text-xl md:text-2xl font-black text-[var(--theme-text)] tracking-[0.4em] uppercase animate-slide-up opacity-0">
-                            Hello I am
+                        <span className="text-xl md:text-2xl font-black text-[var(--theme-text)] tracking-[0.4em] uppercase animate-slide-up opacity-0">
+
                         </span>
                     </div>
 
-                    <h1 className="text-[14vw] md:text-[12rem] lg:text-[15rem] font-black text-[var(--theme-text)] leading-[0.8] tracking-[-0.06em] font-display mb-12 uppercase select-none">
-                        <BubbleText text="MASUD" className="text-purple-500" />.
+                    <h1 className="text-6xl">
+                        <BubbleText text="Hello I am" />
+                        <BubbleText text="MASUD Wubetu" className="text-purple-500 text-[10vw] md:text-[8rem] lg:text-[10rem] font-black text-[var(--theme-text)] leading-[0.8] tracking-[-0.06em] font-display mb-12 uppercase select-none " />.
                     </h1>
                     S
                     <div className="max-w-3xl mx-auto mb-16">
